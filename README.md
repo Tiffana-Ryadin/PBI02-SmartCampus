@@ -1,4 +1,3 @@
-# PBI02-SmartCampus
 # Smart Campus and IoT Information Services Network (Case 13)
 
 Simulasi dan perancangan arsitektur jaringan **Smart Campus** menggunakan **Cisco Packet Tracer 9** untuk mata kuliah *Computer Networks (Business-Oriented Information Systems Network Planning and Architecture)* — **Group PBI02**, **Faculty of Computer Science, UPN Veteran Jakarta (2026)**.
@@ -12,20 +11,13 @@ Topologi jaringan dirancang secara hierarkis dengan blok pengalamatan `10.13.0.0
 * **Access Layer:** `Access Switch` (2960-24TT), `Switch-PT VLAN Access Control`, `AP VLAN Smart Classroom`, dan `AP VLAN Sensors` yang menghubungkan sensor, aktuator, dan *workstation* pengguna.
 * **Dynamic Routing:** **OSPF Area 0** dijalankan pada tautan *point-to-point* antar-*router* (`10.13.255.0/30`) dengan `passive-interface default` pada antarmuka yang menghadap ke VLAN klien/IoT.
 
-👥 Peran Anggota (Group PBI02)
+## 👥 Peran Anggota (Group PBI02)
 
-Nasywa Athiyyah Aufa (2510512084) — Network Configuration
-
-Mengonfigurasi router, VLAN, pengalamatan IP, pengkabelan topologi, serta menyusun materi presentasi (PPT).
-
-Adis Fawaz Guspandi (2510512055) — IoT Application & Functional Testing
-
-Mengatur dashboard IoT, registrasi perangkat, aturan otomatisasi (motion & RFID), serta melakukan pengujian fungsional.
-
-Kenny Tanna Haholongan Pandia (2510512027) — Network Security & OAM Configuration
-
-Mengonfigurasi Extended ACL (IOT-IN, ACCESS-IN, FM-IN, USER-IN), akses manajemen SSHv2, pencatatan Syslog, serta verifikasi keamanan (negative-path testing).
-
-Tiffana Ryadinka Zylastia (2510512107) — Server & Endpoint Configuration
-
-Mengatur IP statis dan layanan server (DHCP/DNS, IoT, Syslog), konektivitas klien/perangkat IoT, serta dokumentasi validasi dan bukti pengujian.
+* **Nasywa Athiyyah Aufa (`2510512084`) — *Network Configuration***
+  * Mengonfigurasi *router*, VLAN, pengalamatan IP, pengkabelan topologi, serta menyusun materi presentasi (PPT).
+* **Adis Fawaz Guspandi (`2510512055`) — *IoT Application & Functional Testing***
+  * Mengatur dashboard IoT, registrasi perangkat, aturan otomatisasi (*motion* & RFID), serta melakukan pengujian fungsional.
+* **Kenny Tanna Haholongan Pandia (`2510512027`) — *Network Security & OAM Configuration***
+  * Mengonfigurasi *Extended ACL* (`IOT-IN`, `ACCESS-IN`, `FM-IN`, `USER-IN`), akses manajemen SSHv2, pencatatan Syslog, serta verifikasi keamanan (*negative-path testing*).
+* **Tiffana Ryadinka Zylastia (`2510512107`) — *Server & Endpoint Configuration***
+  * Mengatur IP statis dan layanan server (DHCP/DNS, IoT, Syslog), konektivitas klien/perangkat IoT, serta dokumentasi validasi dan bukti pengujian.
